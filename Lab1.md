@@ -139,6 +139,9 @@ COLUMN                               CELL
 ## Hbase Vs Cassandra
 ## For Hbase,we need to use versions if a same column family column repeats more than once. The Columns with the same ## name in the column family are stored as versions when repeated.
 
+## Lab1 YouTube Video Link :
+ [Lab1 YouTube Video Link](https://www.youtube.com/watch?v=ppwkEDYgeio&feature=youtu.be)
+
 
 
 
