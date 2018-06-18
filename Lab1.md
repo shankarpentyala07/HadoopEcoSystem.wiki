@@ -1,5 +1,5 @@
 
-Mutual Friends On Facebook :
+# Mutual Friends On Facebook :
 
 Input:
 
@@ -18,17 +18,17 @@ Reduce Code:
 
 
 
-Hbase:
+# Hbase:
 
-Data in the Facebook Inbox Search :
+## Data in the Facebook Inbox Search :
 
-DataTypes:
+## DataTypes:
 
-ColumnFamilies :
+## ColumnFamilies :
 
-TermSearch  {Columns Data Type : MsgID’s- Number,Terms : Text}
+## 1. TermSearch  {Columns Data Type : MsgID’s- Number,Terms : Text}
 
-UserIdSearch { MsgID’s- Number,UserID’s -  Number}
+## 2. UserIdSearch { MsgID’s- Number,UserID’s -  Number}
 
 hbase(main):105:0> scan 'Fb_Inbox_search' ,{VERSIONS => 10}
 
@@ -71,9 +71,9 @@ ROW                                  COLUMN+CELL
  3                                   column=UserIdSearch:1, timestamp=1529340897214, value=9                                                  
 3 row(s) in 0.0410 seconds
 
-1. Query 1:
+## 1. Query 1:
 
-Term Search : 
+## Term Search : 
 
 hbase(main):104:0> get 'Fb_Inbox_search',1,{COLUMN => 'TermSearch:Hi',VERSIONS => 10}
 COLUMN                               CELL                                                                                                     
@@ -81,11 +81,11 @@ COLUMN                               CELL
  TermSearch:Hi                       timestamp=1529340509877, value=1                                                                         
 2 row(s) in 0.0060 seconds
 
-Here we searched user 1 with term Hi and the response message ID’s are 7 and 1.
+## Here we searched user 1 with term Hi and the response message ID’s are 7 and 1.
 
-2. Query 2:
+## 2. Query 2:
 
-Recipient ID Search : 
+## Recipient ID Search : 
 
 hbase(main):106:0> get 'Fb_Inbox_search',1,{COLUMN => 'UserIdSearch:2',VERSIONS => 10}
 COLUMN                               CELL                                                                                                     
@@ -102,14 +102,14 @@ COLUMN                               CELL
 3 row(s) in 0.2510 seconds
 
 
-Here we have the user 1 sent msgID’s to user 2 and the msgID’s are 1,2,6
+## Here we have the user 1 sent msgID’s to user 2 and the msgID’s are 1,2,6
 
-Here we have the user 2 sent msgID’s to user 1 and the msgID’s are 5,4,3
+## Here we have the user 2 sent msgID’s to user 1 and the msgID’s are 5,4,3
 
 
-3. Query 3:
+## 3. Query 3:
 
-User ID 1 Message Inbox:
+## User ID 1 Message Inbox:
 
 hbase(main):017:0> get 'Fb_Inbox_search',1,{COLUMN =>['TermSearch','UserIdSearch'] , VERSIONS => 3}
 COLUMN                               CELL                                                                                                     
@@ -135,9 +135,9 @@ COLUMN                               CELL
  UserIdSearch:3                      timestamp=1529340878580, value=7                                                                         
 20 row(s) in 0.0230 seconds
 
-Here we have queried User ID 1 inbox and we got all the recipient user ID’s and the message ID’s he exchanged with them.
+## Here we have queried User ID 1 inbox and we got all the recipient user ID’s and the message ID’s he exchanged with ## them.
 
-For Hbase,we need to use versions if a same column family column repeats more than once. The Columns with the same name in the column family are stored as versions when repeated.
+## For Hbase,we need to use versions if a same column family column repeats more than once. The Columns with the same ## name in the column family are stored as versions when repeated.
 
 
 Cassandra:
