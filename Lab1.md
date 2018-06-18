@@ -3,17 +3,17 @@ Mutual Friends On Facebook :
 
 Input:
 
-
+![pic1](https://github.com/shankarpentyala07/HadoopEcoSystem/blob/master/pic1.jpg)
 Output :
-
+![pic2](https://github.com/shankarpentyala07/HadoopEcoSystem/blob/master/pic2.jpg)
 
 Map Code:
 
-
+![pic3](https://github.com/shankarpentyala07/HadoopEcoSystem/blob/master/pic3.jpg)
 
 Reduce Code:
 
-
+![pic4](https://github.com/shankarpentyala07/HadoopEcoSystem/blob/master/pic4.jpg)
 
 
 
