@@ -136,11 +136,10 @@ COLUMN                               CELL
 20 row(s) in 0.0230 seconds
 
 ## Here we have queried User ID 1 inbox and we got all the recipient user ID’s and the message ID’s he exchanged with ## them.
-
+## Hbase Vs Cassandra
 ## For Hbase,we need to use versions if a same column family column repeats more than once. The Columns with the same ## name in the column family are stored as versions when repeated.
 
 
-Cassandra:
 
 
 
