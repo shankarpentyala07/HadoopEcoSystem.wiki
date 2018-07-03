@@ -101,46 +101,63 @@ Time taken : 27.498 seconds.
 
 
 Solr Usecase
-Q1. Finding super heroes with bald hair
+Q1. Finding super heroes with bald head
+
+![s1](https://github.com/shankarpentyala07/HadoopEcoSystem/blob/master/BigdataLab2/Documents/Images/s1.jpg)
  
 Time elapsed : 15msec
 Q2.  Retrieving the details of “New God”
+
+![s2](https://github.com/shankarpentyala07/HadoopEcoSystem/blob/master/BigdataLab2/Documents/Images/s2.jpg)
  
 Time elapsed : 2msec
 
 Q3. Details of super heroes published by marvel and those who have blue eyes
+
+![s3](https://github.com/shankarpentyala07/HadoopEcoSystem/blob/master/BigdataLab2/Documents/Images/s3.jpg)
  
 Time elapsed : 5msec
 
 
 
 Q4 . Super heroes between weight range 200-300
+
+![s14](https://github.com/shankarpentyala07/HadoopEcoSystem/blob/master/BigdataLab2/Documents/Images/s4.jpg)
  
 Time elapsed : 35msec
 
 Q5. Retrieving the top 10 male with weight in descending order
+
+![s5](https://github.com/shankarpentyala07/HadoopEcoSystem/blob/master/BigdataLab2/Documents/Images/s5.jpg)
  
 Time elapsed : 10msec
 
 Q6. Retrieving the top 10 female with height in descending order
+
+![s6](https://github.com/shankarpentyala07/HadoopEcoSystem/blob/master/BigdataLab2/Documents/Images/s6.jpg)
  
 Time elapsed : 10msec
 
 Q7. Facet query with field as Publisher
  
+![s7](https://github.com/shankarpentyala07/HadoopEcoSystem/blob/master/BigdataLab2/Documents/Images/s7.jpg)
 Time elapsed : 30msec
 
 Q8. Details of super heroes with type as Vampire
  
-
+![s8](https://github.com/shankarpentyala07/HadoopEcoSystem/blob/master/BigdataLab2/Documents/Images/s8.jpg)
 Time elapsed : 15msec
 
 Q9. Count the number of male super heroes
+
+![s9](https://github.com/shankarpentyala07/HadoopEcoSystem/blob/master/BigdataLab2/Documents/Images/s9.jpg)
  
 Time elapsed : 5msec
 
 
 Q10 . Count the number of female super heroes
+
+![s10](https://github.com/shankarpentyala07/HadoopEcoSystem/blob/master/BigdataLab2/Documents/Images/s10.jpg)
  
 Time elapsed : 3msec
 
