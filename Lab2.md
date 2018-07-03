@@ -13,24 +13,22 @@ Question 1:
 Hive,we choose heroes information data set.
 
 Sample data:
-
+![1](https://github.com/shankarpentyala07/HadoopEcoSystem/blob/master/BigdataLab2/Documents/Images/1.png)
 
 Query :
 
 1.
 
+![2](https://github.com/shankarpentyala07/HadoopEcoSystem/blob/master/BigdataLab2/Documents/Images/2.png)
 
-The 
-
-
-
-
-maximum weight of any super hero is 900.
+The maximum weight of any super hero is 900.
 Time taken : 33.406 seconds
 
 2.
 
+![3](https://github.com/shankarpentyala07/HadoopEcoSystem/blob/master/BigdataLab2/Documents/Images/3.png)
 
+![4](https://github.com/shankarpentyala07/HadoopEcoSystem/blob/master/BigdataLab2/Documents/Images/4.png)
 
 
 The super hero who has maximum weight is sasquatch.
@@ -39,11 +37,14 @@ Time taken : 55.89 seconds
 
 3. Number of male super heroes are:
 
+![5](https://github.com/shankarpentyala07/HadoopEcoSystem/blob/master/BigdataLab2/Documents/Images/5.png)
+
 Male 505
 Time taken : 26.798 seconds
 
 4. Number of female super heroes are :
 
+![6](https://github.com/shankarpentyala07/HadoopEcoSystem/blob/master/BigdataLab2/Documents/Images/6.png)
 
 Female 200
 
@@ -51,6 +52,7 @@ Time taken 26.277 seconds
 
 5. List of Top super heroes publishers:
 
+![7](https://github.com/shankarpentyala07/HadoopEcoSystem/blob/master/BigdataLab2/Documents/Images/7.png)
 
 Marvel Comics stands first with 388 publishes
 
@@ -58,12 +60,13 @@ Time taken : 56.541 seconds
 
 6. Trending Super Heroes Eye color
 
-
+![8](https://github.com/shankarpentyala07/HadoopEcoSystem/blob/master/BigdataLab2/Documents/Images/8.png)
 Blue is Trending
 Time Taken : 57.455 seconds
 
 7. Trending super hero :
 
+![9](https://github.com/shankarpentyala07/HadoopEcoSystem/blob/master/BigdataLab2/Documents/Images/9.png)
 
 Spider Man is the trending super hero
 
@@ -72,7 +75,7 @@ Time taken : 58.464 seconds
 8. Super Heroes who has gone bald ;-)
 
 
-
+![10](https://github.com/shankarpentyala07/HadoopEcoSystem/blob/master/BigdataLab2/Documents/Images/10.png)
 
  
 
@@ -84,14 +87,14 @@ Time taken : 26.18 seconds.
 9.  Black Super Heroes?
 
 
-
+![11](https://github.com/shankarpentyala07/HadoopEcoSystem/blob/master/BigdataLab2/Documents/Images/11.png)
 Unfortunately,there is only 1 black super hero.
 
 Time taken : 26.708 seconds
 
 10. Vampires?
 
-
+![12](https://github.com/shankarpentyala07/HadoopEcoSystem/blob/master/BigdataLab2/Documents/Images/12.png)
 2 of the super heroes are Vampires.
 
 Time taken : 27.498 seconds.
