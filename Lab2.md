@@ -2,12 +2,12 @@
 
 ### Team Id: 14
 
-### Member 1: Ruthvic Punyamurtula   				### Member 2: Shankar Pentyala
-### Class Id: 16						### Class Id: 15
+### Member 1: Ruthvic Punyamurtula   				 Member 2: Shankar Pentyala
+### Class Id: 16						 Class Id: 15
 
 
 
-#Hive Usecase
+# Hive Usecase
 
 ## Dataset:
 ### Hive,we choose Super heroes information data set(Kaggle).
